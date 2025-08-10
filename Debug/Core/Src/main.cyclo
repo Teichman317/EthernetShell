@@ -1,0 +1,6 @@
+../Core/Src/main.c:84:5:main	1
+../Core/Src/main.c:133:6:SystemClock_Config	4
+../Core/Src/main.c:189:5:_write	1
+../Core/Src/main.c:195:6:udp_receive_callback	8
+../Core/Src/main.c:228:6:service_network_events	12
+../Core/Src/main.c:284:6:Error_Handler	1
